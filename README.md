@@ -1,5 +1,7 @@
 # socmel_1
 
+Youtube video: https://www.youtube.com/watch?v=JL7FPLmdea0     
+
 Receiver can be tested without installing the full toolchain. Use the precompiled FPGA gateware:    
 ~/socmel_1/litex-boards/litex_boards/targets/socmel_1/build/sipeed_tang_primer_20k_socmel_1/gateware/sipeed_tang_primer_20k_socmel_1.fs     
 Flash it with Gowin tools or openFPGAloader    
